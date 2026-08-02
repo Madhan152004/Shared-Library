@@ -10,7 +10,6 @@ def call(Map email){
             <p> The Jenkins Job Completed Successfully. Please find the details below:</p>
 
             <p><b>Job Name:</b> ${JOB_NAME}</p>
-            <p><b>Job Description:</b> ${JOB_DESCRIPTION}</p>
             <p><b>Build Number:</b> ${BUILD_NUMBER}</p>
             <p><b>Build Status:</b> ${currentBuild.currentResult}</p>
             <p><b>Build URL:</b> <a href="${BUILD_URL}">${BUILD_URL}</a></p>
