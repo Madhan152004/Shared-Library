@@ -1,7 +1,7 @@
 def call(Map email){
 
     emailext(
-       Subject: "✅ SUCCESS | ${JOB_NAME} #${BUILD_NUMBER}"
+       Subject: "✅ SUCCESS | ${JOB_NAME} #${BUILD_NUMBER}",
        mimeType: 'text/html',
        to: email.to,
        body: """
