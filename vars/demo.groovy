@@ -1,3 +1,4 @@
-def call(Map clone){
-    git url: clone.url, branch: clone.branch
+def call(Map madhan){
+    echo "my name is $madhan.name"
+    echo "my age is $madhan.age"
 }
